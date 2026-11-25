@@ -1,11 +1,41 @@
 :root {
   color-scheme: light;
-  --ink: #24211d;
-  --paper: #f8f5ef;
-  --primary: #8e3b46;
-  --primary-dark: #66252d;
-  --muted: #756f66;
-  --line: #ddd5c8;
+
+  --color-primary-50: oklch(96% 0.02 12);
+  --color-primary-100: oklch(92% 0.04 12);
+  --color-primary-200: oklch(84% 0.08 12);
+  --color-primary-300: oklch(74% 0.12 12);
+  --color-primary-400: oklch(64% 0.14 12);
+  --color-primary-500: oklch(52% 0.15 12);
+  --color-primary-600: oklch(46% 0.14 12);
+  --color-primary-700: oklch(40% 0.12 12);
+  --color-primary-800: oklch(34% 0.10 12);
+  --color-primary-900: oklch(28% 0.08 12);
+
+  --color-neutral-50: oklch(98% 0.008 80);
+  --color-neutral-100: oklch(96% 0.008 80);
+  --color-neutral-200: oklch(88% 0.012 80);
+  --color-neutral-300: oklch(78% 0.014 80);
+  --color-neutral-500: oklch(58% 0.018 80);
+  --color-neutral-800: oklch(30% 0.018 80);
+  --color-neutral-900: oklch(22% 0.018 80);
+
+  --bg-page: var(--color-neutral-50);
+  --bg-card: #ffffff;
+  --text-main: var(--color-neutral-900);
+  --text-muted: var(--color-neutral-500);
+  --border-subtle: var(--color-neutral-200);
+  --brand: var(--color-primary-500);
+  --brand-hover: var(--color-primary-600);
+  --brand-dark: var(--color-primary-900);
+  --color-accent-oklch: oklch(72% 0.19 85);
+
+  --ink: var(--text-main);
+  --paper: var(--bg-page);
+  --primary: var(--brand);
+  --primary-dark: var(--brand-dark);
+  --muted: var(--text-muted);
+  --line: var(--border-subtle);
 }
 
 * {
@@ -15,8 +45,8 @@
 body {
   margin: 0;
   padding-bottom: 76px;
-  background: var(--paper);
-  color: var(--ink);
+  background: var(--bg-page, #f8f5ef);
+  color: var(--text-main, #24211d);
   font-family: Arial, Helvetica, sans-serif;
   line-height: 1.5;
 }
@@ -119,8 +149,8 @@ h2 + .card {
   margin: 0 0 6px;
   padding: 3px 8px;
   border-radius: 999px;
-  background: #f1dce0;
-  color: var(--primary-dark);
+  background: var(--color-accent-oklch);
+  color: var(--text-main);
   font-size: 0.75rem;
   font-weight: 700;
 }
@@ -141,9 +171,37 @@ article:has(.badge:not(:empty)) {
   grid-template-columns: 84px 1fr;
   gap: 14px;
   padding: 12px;
-  background: #ffffff;
-  border: 1px solid var(--line);
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
   border-radius: 12px;
+
+  &:hover {
+    border-color: var(--brand);
+  }
+
+  .card-title {
+    color: var(--text-main);
+    font-size: 1.1rem;
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+  }
+
+  .card-author {
+    color: var(--text-muted);
+  }
+
+  .card-price {
+    color: var(--brand);
+    font-weight: 700;
+  }
+
+  .card-purchase,
+  button {
+    background: var(--brand);
+  }
 }
 
 .book-cover {
@@ -262,38 +320,39 @@ article:has(.badge:not(:empty)) {
   bottom: 0;
   left: 0;
   z-index: 20;
-  background: #ffffff;
-  border-top: 1px solid var(--line);
-}
+  background: var(--bg-card);
+  border-top: 1px solid var(--border-subtle);
 
-.bottom-nav ul {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  margin: 0;
-  padding: 8px 0;
-  list-style: none;
-}
+  ul {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    margin: 0;
+    padding: 8px 0;
+    list-style: none;
+  }
 
-.bottom-nav a {
-  display: block;
-  padding: 8px 4px;
-  color: var(--muted);
-  font-size: 0.75rem;
-  text-align: center;
-  text-decoration: none;
-}
+  a {
+    display: block;
+    padding: 8px 4px;
+    color: var(--text-muted);
+    font-size: 0.75rem;
+    text-align: center;
+    text-decoration: none;
 
-nav a[aria-current="page"] {
-  color: var(--primary);
-  font-weight: 700;
-}
+    &[aria-current="page"] {
+      color: var(--brand);
+      font-weight: 700;
+    }
 
-nav a:not([aria-current="page"]) {
-  color: var(--muted);
-}
+    &:hover {
+      color: var(--text-main);
+    }
 
-nav a:hover {
-  color: var(--primary-dark);
+    &:focus-visible {
+      outline: 3px solid var(--color-primary-200);
+      outline-offset: 2px;
+    }
+  }
 }
 
 nav a:focus-visible,
