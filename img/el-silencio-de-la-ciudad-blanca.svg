@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" role="img">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#c5d6d1"/>
+      <stop offset="1" stop-color="#f0dfc0"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="600" fill="url(#sky)"/>
+  <circle cx="284" cy="157" r="52" fill="#f8f0dc"/>
+  <path d="M0 335 78 258l60 60 92-113 70 92 52-56 48 53v306H0Z" fill="#687c75"/>
+  <path d="M0 394 76 331l65 58 86-84 70 71 60-50 43 40v234H0Z" fill="#344b4c"/>
+  <g fill="#f3ead6" stroke="#667974" stroke-width="5">
+    <path d="M54 383h94v143H54zM174 350h113v176H174zM302 393h60v133h-60z"/>
+  </g>
+  <path d="M54 413h94M174 390h113M54 452h94M174 433h113" stroke="#667974" stroke-width="6"/>
+  <text x="28" y="70" fill="#344b4c" font-family="Arial,sans-serif" font-size="16" letter-spacing="4">MISTERIO</text>
+  <text x="28" y="555" fill="#fffaf0" font-family="Georgia,serif" font-size="27" font-weight="700">EL SILENCIO</text>
+  <text x="28" y="585" fill="#fffaf0" font-family="Georgia,serif" font-size="22" font-weight="700">DE LA CIUDAD BLANCA</text>
+</svg>

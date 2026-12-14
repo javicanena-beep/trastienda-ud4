@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La paciente silenciosa - La Trastienda</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+  </head>
+  <body>
+    <header class="site-header detail-header">
+      <a class="back-link" href="index.html" aria-label="Volver al inicio">
+        <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="m15 18-6-6 6-6"></path>
+        </svg>
+      </a>
+      <a class="brand" href="index.html">La Trastienda</a>
+    </header>
+
+    <main class="book-detail">
+      <article>
+        <h1>La paciente silenciosa</h1>
+        <div class="book-cover-wrap">
+          <img class="card-cover" src="img/la-paciente-silenciosa.svg" alt="">
+          <span class="badge badge--featured">Más vendido</span>
+        </div>
+        <p class="book-author">Alex Michaelides</p>
+        <p class="book-price">19,90 €</p>
+        <button class="btn-primary" type="button" commandfor="modal-cesta" command="show-modal">Añadir a la cesta</button>
+
+        <section class="book-synopsis" aria-labelledby="sinopsis-titulo">
+          <h2 id="sinopsis-titulo">Sinopsis</h2>
+          <p>Alicia Berenson, una pintora de éxito, dispara cinco veces a su marido y después deja de hablar. Su silencio convierte el caso en un misterio que fascina a la prensa y desconcierta a quienes intentan descubrir qué ocurrió.</p>
+          <p>Theo Faber, un psicoterapeuta forense, está decidido a ayudarla a hablar. Al acercarse a la historia de Alicia, descubre que la verdad puede estar escondida en los detalles que todos los demás pasaron por alto.</p>
+        </section>
+
+        <section aria-labelledby="ficha-tecnica-titulo">
+          <h2 id="ficha-tecnica-titulo">Ficha técnica</h2>
+          <ul class="book-specs">
+            <li><strong>ISBN:</strong> 978-84-18187-13-6</li>
+            <li><strong>Páginas:</strong> 336</li>
+            <li><strong>Editorial:</strong> Alfaguara</li>
+            <li><strong>Encuadernación:</strong> Tapa blanda</li>
+          </ul>
+        </section>
+      </article>
+    </main>
+
+    <dialog id="modal-cesta" class="modal" aria-labelledby="titulo-modal-cesta">
+      <h2 id="titulo-modal-cesta">Añadido a tu cesta</h2>
+      <p>La paciente silenciosa se ha guardado en tu cesta. ¿Qué quieres hacer ahora?</p>
+      <a href="carrito.html">Ir a la cesta</a>
+      <form method="dialog">
+        <button type="submit">Seguir leyendo</button>
+      </form>
+    </dialog>
+  </body>
+</html>

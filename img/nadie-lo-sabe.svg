@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600">
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#182a3a"/>
+      <stop offset="1" stop-color="#716078"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="600" fill="url(#night)"/>
+  <circle cx="285" cy="153" r="58" fill="#d8c8a9" opacity=".88"/>
+  <path d="M0 394 79 333l58 46 72-91 74 75 55-42 62 47v232H0Z" fill="#253342"/>
+  <path d="M0 455 102 391l74 63 94-72 60 51 70-39v206H0Z" fill="#17232f"/>
+  <g fill="#e0b879">
+    <rect x="68" y="432" width="12" height="27"/>
+    <rect x="181" y="411" width="12" height="25"/>
+    <rect x="290" y="426" width="12" height="27"/>
+  </g>
+  <text x="30" y="70" fill="#e6d9c4" font-family="Arial,sans-serif" font-size="16" letter-spacing="5">UN MISTERIO</text>
+  <text x="30" y="520" fill="#fff9ee" font-family="Georgia,serif" font-size="45" font-weight="700">NADIE</text>
+  <text x="30" y="566" fill="#fff9ee" font-family="Georgia,serif" font-size="45" font-weight="700">LO SABE</text>
+</svg>

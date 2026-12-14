@@ -13,8 +13,17 @@
     <header class="site-header">
       <a class="brand" href="index.html" aria-label="La Trastienda, inicio">La Trastienda</a>
       <div class="header-actions">
-        <button class="icon-button" type="button" aria-label="Buscar">🔍</button>
-        <button class="icon-button" type="button" aria-label="Abrir menú">☰</button>
+        <button class="icon-button" type="button" aria-label="Buscar">
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <circle cx="10.8" cy="10.8" r="6.8"></circle>
+            <path d="m16 16 5 5"></path>
+          </svg>
+        </button>
+        <button class="icon-button" type="button" aria-label="Abrir menú" popovertarget="menu-drawer">
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
       </div>
     </header>
 
@@ -23,7 +32,7 @@
 
       <section aria-label="Libros en la cesta">
         <article class="cart-item">
-          <div class="book-cover" aria-hidden="true">LP</div>
+          <img class="card-cover" src="img/la-paciente-silenciosa.svg" alt="">
           <div class="cart-details">
             <h2>La paciente silenciosa</h2>
             <p>Alex Michaelides · Tapa dura</p>
@@ -37,7 +46,7 @@
         </article>
 
         <article class="cart-item">
-          <div class="book-cover" aria-hidden="true">SC</div>
+          <img class="card-cover" src="img/el-silencio-de-la-ciudad-blanca.svg" alt="">
           <div class="cart-details">
             <h2>El silencio de la ciudad blanca</h2>
             <p>Eva García Sáenz de Urturi · Ebook</p>
@@ -79,5 +88,20 @@
         <li><a href="perfil.html">Perfil</a></li>
       </ul>
     </nav>
+
+    <aside id="menu-drawer" popover class="drawer" aria-label="Menú lateral">
+      <button class="icon-button" type="button" popovertarget="menu-drawer" popovertargetaction="hide" aria-label="Cerrar menú">
+        <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <path d="m6 6 12 12M18 6 6 18"></path>
+        </svg>
+      </button>
+      <p>La Trastienda</p>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="explorar.html">Explorar</a></li>
+        <li><a href="carrito.html">Cesta</a></li>
+        <li><a href="perfil.html">Perfil</a></li>
+      </ul>
+    </aside>
   </body>
 </html>
